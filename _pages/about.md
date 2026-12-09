@@ -9,10 +9,18 @@ redirect_from:
 
 I am a first-year Ph.D. candidate in Computer Science (2024–Present) at the Hong Kong University of Science and Technology (HKUST), where I am a member of the HKUST NLP Group led by Professor Junxian He, who serves as my Ph.D. supervisor. Previously, I completed my undergraduate studies (B.Eng., 2020–2024) at Shanghai Jiao Tong University (SJTU) in June 2024, where I was also advised by Professor Junxian He and received the Zhiyuan Honor Scholarship.
 
-## Research Interests & Skills
+## Research Interests
 
 My research focuses on natural language processing and machine learning. My specific research interests include:
 
+* LLM Reasoning and Reinforcement Learning
+* Hallucination in Vision-Language Models (VLM)
+* LLM Truthfulness and Interpretability
+
+## Skills
+
+* Natural Language Processing
+* Machine Learning
 * LLM Reasoning and Reinforcement Learning
 * Hallucination in Vision-Language Models (VLM)
 * LLM Truthfulness and Interpretability

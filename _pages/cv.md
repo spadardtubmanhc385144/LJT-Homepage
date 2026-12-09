@@ -25,7 +25,7 @@ Research Experience
 * June 2023 – December 2023: Research Intern, Shanghai AI Lab (Advisor: Prof. Yu Cheng)
 * 2024 – Present: Ph.D. Candidate at HKUST NLP Group, Hong Kong University of Science and Technology (Supervisor: Professor Junxian He)
 
-Skills & Research Areas
+Skills
 ======
 * Natural Language Processing
 * Machine Learning
